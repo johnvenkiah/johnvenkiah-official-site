@@ -9,9 +9,24 @@ import tingsek_ljupet from '../../images/tingsek-ljupet.jpg';
 import cover_wwnba_small from '../../images/cover_wwnba_small.jpeg';
 import cover_aiwiy from '../../images/cover_aiwiy.jpg';
 import ifsgCover from '../../images/ifsg_cover.png';
+import efawCover from '../../images/efawCover.jpg';
 import noitesCover from '../../images/noites_cover.webp';
 
 const albumData = [
+  {
+    id: 'venkiah_efaw',
+    img_url: efawCover,
+    alt_attr: 'Single Cover: Venkiah - "Eden for a Week"',
+    title: 'Venkiah - Eden for a Week (2026)',
+    spotify_url:
+      'https://open.spotify.com/track/61dcdDikifeS5Yuhi2XrQa?si=e8f5d554d7b84a52',
+    apple_url:
+      'https://geo.music.apple.com/album/eden-for-a-week-single/6835258344',
+    tidal_url: 'https://tidal.com/album/579400389/u',
+    deezer_url: 'https://link.deezer.com/s/352fr27oMoXtSIj2IAx30',
+    buy_link:
+      'https://music.apple.com/se/album/eden-for-a-week/6835258344?i=6835258345&l=en-GB',
+  },
   {
     id: 'venkiah_ifsg',
     img_url: ifsgCover,

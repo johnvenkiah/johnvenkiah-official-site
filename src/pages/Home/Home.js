@@ -27,8 +27,8 @@ export default function Home({ modalOpen, setModalOpen }) {
     }
 
     setLinkData({
-      url: 'https://distrokid.com/hyperfollow/venkiah/eden-for-a-week',
-      text: 'Presave "Eden For A Week"',
+      url: 'https://open.spotify.com/track/61dcdDikifeS5Yuhi2XrQa?si=a60098c351dd4cde',
+      text: 'Listen to "Eden for a Week" on Spotify',
     });
   }, []); // Empty dependency array ensures this runs once when the component mounts
 
