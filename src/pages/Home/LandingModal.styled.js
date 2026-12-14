@@ -55,7 +55,7 @@ export const LandingModalContainer = styled(ModalContainer)`
 
 export const CoverArtImage = styled.img`
   width: 100%;
-  max-width: 300px; /* Keeps the image from blowing up too large */
+  /* max-width: 300px; */
   aspect-ratio: 1 / 1;
   border-radius: 12px;
   box-shadow: 0 0 1rem 0 #000;
